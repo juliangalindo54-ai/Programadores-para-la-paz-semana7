@@ -1,0 +1,18 @@
+ Se envió una petición POST a /reportes con el siguiente JSON:
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+Luego se consultó la ruta GET /reportes.
+
+El servidor devolvió una lista de reportes registrados, por ejemplo:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]

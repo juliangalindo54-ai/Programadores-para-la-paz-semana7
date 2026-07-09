@@ -1,0 +1,9 @@
+Es importante que las comunidades puedan registrar reportes en una plataforma tecnológica.
+Esto permite comunicar los problemas de manera rápida y organizada.
+Los ciudadanos pueden informar situaciones que afectan a su barrio o comunidad.
+La información estructurada facilita el seguimiento de cada reporte.
+También ayuda a las autoridades a identificar las necesidades más urgentes.
+Las API permiten compartir información entre diferentes sistemas de forma eficiente.
+Gracias a estas herramientas se pueden generar estadísticas y tomar mejores decisiones.
+Además, se fomenta la participación y la colaboración de la comunidad.
+En conclusión, las plataformas tecnológicas contribuyen a resolver problemas y mejorar la calidad de vida de las personas.
